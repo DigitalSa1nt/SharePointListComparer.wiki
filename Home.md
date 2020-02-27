@@ -6,4 +6,4 @@ This tool was developed as a way to compare SharePoint lists in order to aid the
 
 It also acts as a quick way to easily navigate a lists different views and their assigned field references.
 
-This wiki will talk you through the basic straight forward steps required to compare two SharePoint lists, either Local or Online/On-Prem.
+This wiki will talk you through the basic steps required to compare two SharePoint lists, either Local or Online/On-Prem.
